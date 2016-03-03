@@ -45,6 +45,7 @@ michelin
 
 ■herokuのURL
 https://floating-brook-35059.herokuapp.com/
+https://floating-brook-35059.herokuapp.com/index.html
 
 ■みんなのユーザID
 kannyu
