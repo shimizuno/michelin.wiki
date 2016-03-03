@@ -26,16 +26,13 @@ git push -u shimizuno branch_【各自の名前】
 9.ローカルリポジトリの確認
 git branch -vv
 
-10.michelinをHerokuへ登録
+10.ローカルリポジトリのBranchのmichelinをHerokuへ登録
 heroku login
 heroku create
 git push heroku master
 
-
-10.リモートレポジトリの確認（GitHub/Heroku）
+11.リモートレポジトリの確認（GitHub/Heroku）
 git remote -vv
-
-
 
 ■GitHubプロジェクト名
 shimizuno
@@ -48,7 +45,6 @@ kannyu
 memidam
 shimizuno
 mikakokido
-
 
 
 
