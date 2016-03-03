@@ -1,7 +1,7 @@
 1./home/vagrantにてクローンする
 git clone shimizuno/michelin
 
-2.リモートレポジトリの確認（GitHubのみ）
+2.リモートレポジトリの確認（GitHubのみ）（以下/home/vagrant/michelinで実行）
 git remote -vv
 
 3.ローカルリポジトリの確認
