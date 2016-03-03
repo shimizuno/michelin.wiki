@@ -26,10 +26,13 @@ git push --set-upstream branch_【各自の名前】
 9.ローカルリポジトリの確認
 git branch -vv
 
-10.ローカルリポジトリのBranchのmichelinをHerokuへ登録
+10.ローカルリポジトリのBranchのmichelinをherokuのmasterへ登録
 heroku login
 heroku create
 git push heroku master
+
+※初回以後はheroku branchにpushする
+git push heroku branch_【各自の名前】
 
 11.リモートレポジトリの確認（GitHub/Heroku）
 git remote -vv
