@@ -40,6 +40,9 @@ shimizuno
 ■レポジトリ名
 michelin
 
+■herokuのURL
+https://floating-brook-35059.herokuapp.com/
+
 ■みんなのユーザID
 kannyu
 memidam
