@@ -18,7 +18,7 @@ git add .
 git commit -m 'Commit 【各自の名前】_【各自での連番】'
 
 7.GitHubへの反映
-git push -u shimizuno branch_【各自の名前】
+git push --set-upstream branch_【各自の名前】
 
 8.プルリ
 ブラウザで！
